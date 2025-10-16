@@ -1,4 +1,3 @@
-// utils/login.js
 export async function login(page) {
   const { APP_URL, APP_USERNAME, APP_PASSWORD } = process.env;
 
@@ -11,4 +10,3 @@ export async function login(page) {
   await page.click('button[type="submit"]');
   await page.waitForSelector("h1.text-xl.font-semibold.text-gray-900", { timeout: 10000 });
 }
-

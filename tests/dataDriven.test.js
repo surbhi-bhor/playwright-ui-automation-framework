@@ -1,4 +1,3 @@
-// tests/dataDriven.test.js
 import { test, expect } from "@playwright/test";
 import { login } from "../utils/login.js";
 import testData from "../data/testCases.json" assert { type: "json" };
